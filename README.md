@@ -295,3 +295,7 @@ cd ../server && go run .     # http://127.0.0.1:8090: the playground and the API
 
 MIT. The spec tests are downloaded, not included; they are under the Apache 2.0 licence of the
 WebAssembly project.
+
+---
+
+[Commit history](https://github.com/YUStulinu/Wasp/commits/main/) · [Contributors](https://github.com/YUStulinu/Wasp/graphs/contributors)
